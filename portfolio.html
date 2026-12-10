@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #f5f7fa;
+            font-family: Arial, sans-serif;
+            padding-top: 65px;
+        }
+
+        .navbar {
+            background-color: #111827;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .navbar-brand {
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: white;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover {
+            color: #38bdf8;
+        }
+
+        .home {
+            background-color: #f5f7fa;
+            color: #111827;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            font-weight: bold;
+        }
+
+        .home span {
+            color: #0284c7;
+        }
+
+        .home p {
+            color: #64748b;
+            margin-top: 15px;
+        }
+
+        .btn-custom {
+            background-color: #38bdf8;
+            color: #111827;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            border: none;
+        }
+
+        .btn-custom:hover {
+            background-color: #0284c7;
+            color: white;
+        }
+
+        .section {
+            padding: 70px 20px;
+            background-color: #f5f7fa;
+        }
+
+        .heading {
+            color: #1e293b;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        .skill-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            background-color: #dbeafe;
+            transform: translateY(-7px);
+        }
+
+        .project-card {
+            background-color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 25px;
+            height: 100%;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-card h5 {
+            color: #0284c7;
+            font-weight: bold;
+        }
+
+        .contact {
+            background-color: #f5f7fa;
+        }
+
+        footer {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">MyPortfolio.</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="home" id="home">
+        <h5 class="text-info">WELCOME TO MY PORTFOLIO</h5>
+        <h1>Hello, I'm <span>Chandru</span></h1>
+        <h4>Full Stack Developer</h4>
+        <p>I build responsive websites and explore new technologies.</p>
+        <br>
+        <a href="#projects" class="btn btn-custom">View My Work</a>
+        <a href="#contact" class="btn btn-outline-dark rounded-pill ms-2">Contact Me</a>
+    </section>
+
+    <section class="section container" id="about">
+        <h2 class="heading text-center">About Me</h2>
+        <p class="text-center text-secondary">
+            I am a Computer Science Engineering graduate with an interest in
+            full-stack web development. I enjoy building responsive websites,
+            learning new technologies and solving real-world problems.
+        </p>
+    </section>
+
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="heading text-center">My Skills</h2>
+
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">HTML</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">CSS</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">JavaScript</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">Bootstrap</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">Python</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">MySQL</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">React</div>
+                </div>
+
+                <div class="col-md-3 col-6">
+                    <div class="skill-card">Git & GitHub</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container" id="projects">
+        <h2 class="heading text-center">My Projects</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <h5>Ad Click Fraud Detection</h5>
+                    <p class="text-secondary">
+                        Developed a machine learning model to detect and classify
+                        fraudulent advertisement clicks by analysing user behaviour
+                        and click patterns.
+                    </p>
+                    <p class="text-secondary">
+                        Identified suspicious click activities to reduce invalid ad
+                        traffic and improve digital advertising accuracy.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <h5>Conversational AI Chatbot</h5>
+                    <p class="text-secondary">
+                        Built an AI-powered chatbot interface using JavaScript
+                        with a conversational UI.
+                    </p>
+                    <p class="text-secondary">
+                        Integrated an AI API to generate dynamic, human-like
+                        responses with typing indicators, quick replies and
+                        error handling.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <h5>Travel Planning Website</h5>
+                    <p class="text-secondary">
+                        Developed a travel website to explore destinations,
+                        bus routes, parking areas, hotels and restaurants.
+                    </p>
+                    <p class="text-secondary">
+                        Included travel options, nearby attractions and
+                        accommodation suggestions to make trip planning easier.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="container text-center">
+            <h2 class="heading">Get In Touch</h2>
+           
+
+            <p><strong>Email:</strong> chandru.dev2005@gmail.com</p>
+            <p><strong>Phone:</strong>9361593865</p>
+
+            <a href="mailto:yourmail@gmail.com" class="btn btn-primary rounded-pill px-4">
+                Send Me an Email
+            </a>
+        </div>
+    </section>
+
+
+
+   
+
+</body>
+</html>
